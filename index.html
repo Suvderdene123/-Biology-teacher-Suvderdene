@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biology World — орчин үеийн биологийн цахим сургалтын платформ">
+  <title>Biology World — Биологийн цахим сургууль</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Biology World нүүр">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img"><path d="M24 39C13 34 8 26 10 16c8 1 14 5 16 13 2-8 8-12 16-13 2 10-3 18-18 23Z"/><path d="M24 29c-2-7-7-12-14-13M24 29c2-7 7-12 14-13M24 29v10" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span><strong>Biology</strong><small>WORLD</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Үндсэн цэс">
+        <a class="active" href="#home">Нүүр</a>
+        <a href="#courses">Хичээлүүд</a>
+        <a href="#features">Онцлог</a>
+        <a href="#about">Бидний тухай</a>
+      </nav>
+
+      <button class="login-button" id="openLogin" type="button" aria-haspopup="dialog">Нэвтрэх</button>
+      <button class="menu-button" id="menuButton" type="button" aria-label="Цэс" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Цахим сургалтын орчин</span>
+          <h1>Биологийг <span>ажиглаад</span><br>ойлгох цаг ирлээ.</h1>
+          <p>Байгаль, амьдрал, хүний биетийн хамгийн сонирхолтой мэдлэгийг инээдмийн орчинд хамт судалъя.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#courses">Суралж эхлэх <span aria-hidden="true">→</span></a>
+            <button class="text-button" type="button" id="watchIntro"><span class="play-icon" aria-hidden="true">▶</span> Танилцуулга</button>
+          </div>
+          <div class="stats" aria-label="Платформын статистик">
+            <div><strong>12+</strong><span>Сургалтын хөтөлбөр</span></div>
+            <div><strong>240+</strong><span>Интерактив хичээл</span></div>
+            <div><strong>98%</strong><span>Сэтгэл ханамж</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Биологийн сургалтын дүрслэл">
+          <div class="leaf leaf-one"></div><div class="leaf leaf-two"></div>
+          <div class="visual-card">
+            <div class="card-topline"><span>Өнөөдрийн хичээл</span><span class="status-dot"></span></div>
+            <div class="plant-scene">
+              <div class="sun"></div>
+              <div class="plant"><div class="stem"></div><div class="leaf-shape left-l"></div><div class="leaf-shape right-l"></div><div class="leaf-shape left-t"></div><div class="leaf-shape right-t"></div><div class="flower"><i></i><i></i><i></i><i></i><b></b></div></div>
+              <div class="soil"></div>
+            </div>
+            <div class="progress-row"><div><span>Ургамал судлах</span><strong>75%</strong></div><div class="progress"><i></i></div></div>
+          </div>
+          <div class="floating-badge badge-one"><span>🧬</span><div><strong>ДНХ</strong><small>Генетик</small></div></div>
+          <div class="floating-badge badge-two"><span>🔬</span><div><strong>Интерактив</strong><small>Туршлага</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses" id="courses">
+      <div class="container">
+        <div class="section-heading"><span>Манай хичээлүүд</span><h2>Амьдралын талаарх мэдлэгээ өргөжүүлээрэй</h2></div>
+        <div class="course-grid">
+          <article class="course-card"><div class="course-icon">🌿</div><h3>Ургамлын судлал</h3><p>Ургамлын бүтэц, өсөлт, фотосинтезийн үйл явц.</p><a href="#">Дэлгэрэнгүй <span>→</span></a></article>
+          <article class="course-card"><div class="course-icon">🧬</div><h3>Генетик ба ДНХ</h3><p>Ген, удамшил, амьтны удамшлын онол.</p><a href="#">Дэлгэрэнгүй <span>→</span></a></article>
+          <article class="course-card"><div class="course-icon">🦋</div><h3>Амьдралын төрөл</h3><p>Амьтан, бактери, мөөгөнцөрийн төрөл зүйлс.</p><a href="#">Дэлгэрэнгүй <span>→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container feature-grid">
+        <div><span class="feature-number">01</span><h3>Интерактив туршлага</h3><p>Гүнзгий ойлголтыг практик даалгавраар бэхжүүлнэ.</p></div>
+        <div><span class="feature-number">02</span><h3>Чанартай агуулга</h3><p>Манай багш нарын бэлтгэсэн үнэн зөв хичээлүүд.</p></div>
+        <div><span class="feature-number">03</span><h3>Ялгарсан хариулт</h3><p>Өөрийн ахиц дэвшлийг тогтмол дагаарай.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle" hidden>
+    <div class="login-modal">
+      <button class="modal-close" id="closeLogin" type="button" aria-label="Хаах">×</button>
+      <div class="modal-brand"><span class="brand-mark small">🌿</span><span><strong>Biology</strong><small>WORLD</small></span></div>
+      <h2 id="loginTitle">Системд нэвтрэх</h2><p>Үүргээ сонгон үргэлжлүүлнэ үү</p>
+      <div class="role-options">
+        <button type="button" data-role="Багш"><span>👩‍🏫</span><strong>Багш</strong><small>Хичээл удирдах</small></button>
+        <button type="button" data-role="Сурагч"><span>🎓</span><strong>Сурагч</strong><small>Сургалтандаа холбогдох</small></button>
+        <button type="button" data-role="Эцэг эх"><span>👨‍👩‍👧</span><strong>Эцэг эх</strong><small>Ахиц дагах</small></button>
+      </div>
+      <form id="loginForm">
+        <label>Имэйл хаяг<input type="email" name="email" placeholder="name@example.com" required></label>
+        <label>Нууц үг<input type="password" name="password" placeholder="••••••••" minlength="6" required></label>
+        <button class="submit-button" type="submit">Нэвтрэх</button>
+      </form>
+    </div>
+  </div>
+
+  <footer id="about"><div class="container"><span>© 2026 Biology World</span><span>Биологийн мэдлэгийг хэнд ч хүртээмжтэй болгоно.</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
